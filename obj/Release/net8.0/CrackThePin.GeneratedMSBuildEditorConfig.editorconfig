@@ -1,0 +1,15 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = CrackThePin
+build_property.ProjectDir = C:\Users\Admin\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\bc8f0fbd-9169-4486-a278-2dd55115b04b\59f2fa8a-8d8d-4e69-b75e-a286091baa0c\scratch-2026-12-06-7ca07a\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
